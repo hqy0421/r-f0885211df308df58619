@@ -1,6 +1,7 @@
 1.14.3 - Unreleased
 -------------------
 
+- feat: added the :mod:`agate.recon` subpackage for invoice/receipt reconciliation (FIFO 核销) per customer and currency. :class:`.ReconciliationEngine` produces native agate tables for allocation detail, two-sided document balances and open-amount aging, and supports atomic, account-scoped corrections (insert, update, cancel) with immutable snapshots.
 - feat: :class:`.Median`, :class:`.Percentiles`, :class:`.Quartiles`, :class:`.Quintiles`, :class:`.Deciles` and :class:`.IQR` can be applied to :class:`.TimeDelta` columns, like :class:`.Sum` and :class:`.Mean`.
 - fix: :meth:`.Table.distinct` now deduplicates rows when ``key`` is a sequence of column names.
 - fix: :class:`.Rank` ranks null values last when ``reverse=True``.
